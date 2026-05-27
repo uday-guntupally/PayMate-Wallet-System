@@ -8,8 +8,8 @@ public class Sendotp{
 	public static int sendOTP(String to) {
         	Scanner scanner = new Scanner(System.in);
 
-        	String from = "ronyudayrony@gmail.com";
-        	String password = "tswbzvnyrinohsjw";
+        	String from = "Yourmail@gmail.com";
+        	String password = "Your_App_PWD";
 
         	Random rand = new Random();
         	int otp = rand.nextInt(9000) + 1000;

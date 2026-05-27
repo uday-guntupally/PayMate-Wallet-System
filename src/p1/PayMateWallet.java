@@ -11,7 +11,7 @@ class PayMate {
         	this.username = username;
         	this.email = email.toLowerCase();
         	this.password = password;
-		this.phoneNumber = phoneNumber;
+		    this.phoneNumber = phoneNumber;
         	this.wallet = new Wallet(); 
     	}
 
