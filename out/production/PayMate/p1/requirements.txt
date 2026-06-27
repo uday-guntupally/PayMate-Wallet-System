@@ -1,0 +1,9 @@
+Dependencies:
+
+- jakarta.mail.jar
+- jakarta.activation.jar
+
+Software Required:
+
+- Java JDK 8+
+- IntelliJ IDEA or Eclipse
